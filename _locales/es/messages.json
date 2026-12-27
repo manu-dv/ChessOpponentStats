@@ -1,0 +1,71 @@
+{
+  "extName": {
+    "message": "Chess Opponent Stats — Quick Overlay"
+  },
+  "extDescription": {
+    "message": "Muestra las estadísticas públicas de tu rival en Chess.com en un overlay flotante."
+  },
+  "toggleLabel": {
+    "message": "Activar overlay"
+  },
+  "clearCacheBtn": {
+    "message": "Limpiar caché"
+  },
+  "cacheCleared": {
+    "message": "La caché se ha vaciado correctamente."
+  },
+  "cacheEmpty": {
+    "message": "No hay datos en la caché."
+  },
+  "supportLink": {
+    "message": "Apoyar el proyecto ☕"
+  },
+  "minimizeTitle": {
+    "message": "Minimizar"
+  },
+  "closeTitle": {
+    "message": "Cerrar"
+  },
+  "bestEloLabel": {
+    "message": "Mejor Elo"
+  },
+  "gamesLabel": {
+    "message": "partidas"
+  },
+  "eloStable": {
+    "message": "Elo estable"
+  },
+  "eloProvisional": {
+    "message": "Elo provisional"
+  },
+  "noGames": {
+    "message": "Sin partidas registradas"
+  },
+  "winsTitle": {
+    "message": "Victorias"
+  },
+  "drawsTitle": {
+    "message": "Tablas"
+  },
+  "lossesTitle": {
+    "message": "Derrotas"
+  },
+  "winShort": {
+    "message": "G"
+  },
+  "drawShort": {
+    "message": "T"
+  },
+  "lossShort": {
+    "message": "P"
+  },
+  "otherEloPrefix": {
+    "message": "Otros Elo"
+  },
+  "notAffiliated": {
+    "message": "No afiliado a Chess.com ·"
+  },
+  "coffeeLink": {
+    "message": "Café ☕"
+  }
+}

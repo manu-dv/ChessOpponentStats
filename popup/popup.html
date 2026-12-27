@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chess Opponent Stats</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+
+<body>
+  <main class="popup-container">
+    <header class="popup-header">
+      <h1 class="popup-title">Opponent Stats</h1>
+      <span class="popup-badge">v0.1</span>
+    </header>
+
+    <section class="popup-card">
+      <label class="toggle-row" for="toggle-enabled">
+        <span class="toggle-label" data-i18n="toggleLabel">Activar overlay</span>
+        <input type="checkbox" id="toggle-enabled" class="toggle-input" checked />
+        <span class="toggle-slider" aria-hidden="true"></span>
+      </label>
+    </section>
+
+    <section class="popup-actions">
+      <button type="button" id="btn-clear-cache" class="btn-secondary" data-i18n="clearCacheBtn">
+        Limpiar caché
+      </button>
+      <p id="cache-status" class="status-text" aria-live="polite"></p>
+    </section>
+
+    <footer class="popup-footer">
+      <a href="https://buymeacoffee.com/apps.mdv.builds" id="link-support" class="support-link" target="_blank"
+        rel="noopener noreferrer" data-i18n="supportLink">
+        Apoyar el proyecto ☕
+      </a>
+    </footer>
+  </main>
+
+  <script src="../utils/storage.js"></script>
+  <script src="popup.js"></script>
+</body>
+
+</html>

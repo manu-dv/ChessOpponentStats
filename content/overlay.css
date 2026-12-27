@@ -1,0 +1,225 @@
+.cos-overlay {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    z-index: 99999;
+    width: 252px;
+    background-color: #18191c;
+    color: #f1f3f5;
+    border: 1px solid #2c2e33;
+    border-radius: 10px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 12px;
+    line-height: 1.4;
+    overflow: hidden;
+    user-select: none;
+}
+
+.cos-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 9px 12px;
+    background-color: #202226;
+    border-bottom: 1px solid #2c2e33;
+    cursor: grab;
+}
+
+.cos-header:active {
+    cursor: grabbing;
+}
+
+.cos-header-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+.cos-avatar-badge {
+    width: 20px;
+    height: 20px;
+    border-radius: 5px;
+    object-fit: cover;
+    display: block;
+    flex-shrink: 0;
+}
+
+.cos-username {
+    font-size: 13px;
+    font-weight: 600;
+    color: #ffffff;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.cos-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-shrink: 0;
+}
+
+.cos-icon-btn {
+    width: 20px;
+    height: 20px;
+    border: none;
+    border-radius: 4px;
+    background: transparent;
+    color: #909296;
+    font-size: 14px;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.cos-icon-btn:hover {
+    background-color: #2c2e33;
+    color: #f1f3f5;
+}
+
+.cos-body {
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.cos-overlay.cos-minimized .cos-header {
+    border-bottom: none;
+}
+
+.cos-overlay.cos-minimized .cos-body {
+    display: none;
+}
+
+.cos-mode-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    color: #909296;
+    text-transform: uppercase;
+}
+
+.cos-rating-row {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+}
+
+.cos-rating-main {
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.2;
+}
+
+.cos-rating-best {
+    font-size: 11px;
+    color: #909296;
+}
+
+.cos-meta {
+    font-size: 11px;
+    color: #909296;
+}
+
+.cos-ratio-bar {
+    display: flex;
+    width: 100%;
+    height: 6px;
+    background-color: #2c2e33;
+    border-radius: 999px;
+    overflow: hidden;
+    margin-top: 2px;
+}
+
+.cos-bar-win {
+    background-color: #22c55e;
+    transition: width 0.25s ease;
+}
+
+.cos-bar-draw {
+    background-color: #6b7280;
+    transition: width 0.25s ease;
+}
+
+.cos-bar-loss {
+    background-color: #ef4444;
+    transition: width 0.25s ease;
+}
+
+.cos-ratio-legend {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10.5px;
+    font-weight: 600;
+}
+
+.cos-win-text {
+    color: #4ade80;
+}
+
+.cos-draw-text {
+    color: #9ca3af;
+}
+
+.cos-loss-text {
+    color: #f87171;
+}
+
+.cos-divider {
+    height: 1px;
+    background-color: #2c2e33;
+    margin: 2px 0;
+}
+
+.cos-secondary {
+    font-size: 11px;
+    color: #c1c2c5;
+}
+
+.cos-footer {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 10px;
+    color: #6c6f75;
+}
+
+.cos-footer-link {
+    color: #909296;
+    text-decoration: none;
+    transition: color 0.15s ease;
+}
+
+.cos-footer-link:hover {
+    color: #f1f3f5;
+    text-decoration: underline;
+}
+
+@media (min-width: 961px) and (max-width: 1366px) {
+    .cos-overlay {
+        top: 16px !important;
+        right: 16px !important;
+        left: auto !important;
+        bottom: auto !important;
+        transform: none !important;
+    }
+}
+
+@media (max-width: 960px) {
+    .cos-overlay {
+        top: auto !important;
+        bottom: 12px !important;
+        left: 50% !important;
+        right: auto !important;
+        transform: translateX(-50%);
+    }
+}
